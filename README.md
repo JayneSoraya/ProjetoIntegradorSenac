@@ -275,9 +275,9 @@ Os documentos acadêmicos das entregas anteriores (DOCX e PDF) estão em [`docs/
 
 ## 👥 Integrantes
 
-| [<img src="https://avatars.githubusercontent.com/u/67378860?v=4" width=115 alt="Foto de Jayne Soraya"><br><sub>**Jayne Soraya**</sub>](https://github.com/JayneSoraya) | [<img src="https://avatars.githubusercontent.com/u/85366337?v=4" width=115 alt="Foto de Diego Rodrigues"><br><sub>**Diego Rodrigues**</sub>](https://github.com/Yurtachi) | [<img src="https://avatars.githubusercontent.com/u/75775034?v=4" width=115 alt="Foto de Vinícius Santos"><br><sub>**Vinícius Santos**</sub>](https://github.com/itvinl) |
-| :---: | :---: | :---: |
-| Desenvolvedora Full-Stack | Desenvolvedor Full-Stack | Desenvolvedor Full-Stack |
+| [<img src="https://avatars.githubusercontent.com/u/67378860?v=4" width=115 alt="Foto de Jayne Soraya"><br><sub>**Jayne Soraya**</sub>](https://github.com/JayneSoraya) | [<img src="https://avatars.githubusercontent.com/u/85366337?v=4" width=115 alt="Foto de Diego Rodrigues"><br><sub>**Diego Rodrigues**</sub>](https://github.com/Yurtachi) | [<img src="https://avatars.githubusercontent.com/u/75775034?v=4" width=115 alt="Foto de Vinícius Santos"><br><sub>**Vinícius Santos**</sub>](https://github.com/itvinl) |[<img src="https://avatars.githubusercontent.com/u/202426628?v=4" width=115 alt="Foto de Diego Mantovani"><br><sub>**Diego Mantovani**</sub>](https://github.com/mantovanidg) |
+| :---: | :---: | :---: | :---: |
+| Desenvolvedora Full-Stack | Desenvolvedor Full-Stack | Desenvolvedor Full-Stack |Desenvolvedor Full-Stack |
 
 Sugestões e correções são bem-vindas por issue ou pull request, seguindo o [guia de contribuição](CONTRIBUTING.md).
 
